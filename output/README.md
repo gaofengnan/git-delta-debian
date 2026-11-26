@@ -2,6 +2,8 @@
 
 # delta
 
+> Fork of [dariogriffo/git-delta-debian](https://github.com/dariogriffo/git-delta-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **A syntax-highlighting pager for git, diff, grep and blame output.**
 
 ![GitHub Release](https://img.shields.io/github/v/release/dandavison/delta?display_name=tag&color=%23a6a)

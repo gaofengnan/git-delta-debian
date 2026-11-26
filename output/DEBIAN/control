@@ -1,10 +1,10 @@
 Source: git-delta
 Section: vcs
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://dandavison.github.io/delta/
 Package: git-delta
-Version: git_delta_VERSION-BUILD_VERSION~griffo
+Version: git_delta_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: DELTA_DEPENDS
 Recommends: git, less
